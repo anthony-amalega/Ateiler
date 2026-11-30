@@ -1,0 +1,6 @@
+{
+  "name": "Surd Quest: Radical Realm",
+  "description": "An interactive math adventure and visual sandbox to teach students surds, simplifying radicals, operations, and rationalising denominators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
